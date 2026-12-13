@@ -1,0 +1,40 @@
+mahenergy2026: 66 GRs read (0 set aside, left out)
+
+each cell: how many, and their share of the column's GRs (or of what the measure says, [of ...])
+
+                                                         all     before 2010       2010-2019       from 2020
+GRs                                                       66               0               0              66
+pages                                                    334               0               0             334
+pages read by OCR                                          7               0               0               7
+
+scans (a page with no text layer)                    0 (0%)               -               -          0 (0%) 
+legacy font or hidden text, read by OCR            1 (1.5%)               -               -        1 (1.5%) 
+pages read by OCR [of pages]                       7 (2.1%)               -               -        7 (2.1%) 
+words a page (median)                                   267               -               -             267 
+under 30 words a page                                0 (0%)               -               -          0 (0%) 
+characters not converted                         20 (30.3%)               -               -      20 (30.3%) 
+no subject                                           0 (0%)               -               -          0 (0%) 
+no order number                                      0 (0%)               -               -          0 (0%) 
+no order kind                                        0 (0%)               -               -          0 (0%) 
+no issue date                                        0 (0%)               -               -          0 (0%) 
+no GR code                                           0 (0%)               -               -          0 (0%) 
+no issue date, nor the portal's                      0 (0%)               -               -          0 (0%) 
+no decision section                                3 (4.5%)               -               -        3 (4.5%) 
+no masthead section                                  0 (0%)               -               -          0 (0%) 
+no signature section                                 0 (0%)               -               -          0 (0%) 
+a section found without its heading                1 (1.5%)               -               -        1 (1.5%) 
+with tables                                      45 (68.2%)               -               -      45 (68.2%) 
+a table cell spilling                             7 (10.6%)               -               -       7 (10.6%) 
+a scan's table not kept                              0 (0%)               -               -          0 (0%) 
+flagged: a sentence cut in two                   19 (28.8%)               -               -      19 (28.8%) 
+flagged: a table to check                        10 (15.2%)               -               -      10 (15.2%) 
+flagged: list lines read as one paragraph            0 (0%)               -               -          0 (0%) 
+flagged: suspect characters                      29 (43.9%)               -               -      29 (43.9%) 
+issue date = portal's date (of those read)         64 (97%)               -               -        64 (97%) 
+GR code = portal's code (of those read)                   -               -               -               - 
+
+(no other department's scorecard: nothing compared)
+  issue date differs from the portal's: 2 GRs (2 within a month), review/setup/scorecard/dates.tsv
+
+20 GRs for a person to mark (ok: y/n; note: what is wrong): review/setup/samples.tsv
+for a person to read: review/setup/scorecard.html
