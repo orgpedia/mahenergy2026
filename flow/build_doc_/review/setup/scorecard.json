@@ -2,7 +2,7 @@
  "dept": "mahenergy2026",
  "grs": 66,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 66,
   "to_read": 66,
@@ -545,6 +545,13 @@
    "issues": 106,
    "share": 28.8,
    "grs": 19
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 2,
+   "share": 3.0,
+   "grs": 2
   }
  }
 }
